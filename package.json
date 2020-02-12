@@ -75,7 +75,7 @@
     "url": "git+https://github.com/BlackrockDigital/startbootstrap-freelancer.git"
   },
   "scripts": {
-    "start": "gulp watch"
+    "start": "node init && gulp watch"
   },
   "title": "Freelancer",
   "version": "5.1.3"
